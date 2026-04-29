@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pesquisa Kotlin Android</string>
+    <string name="menu_home">Inicio</string>
+    <string name="menu_tasks">Tarefas</string>
+    <string name="home_title">Projeto Pratico em Kotlin Android</string>
+    <string name="home_description">Este app demonstra Bottom Navigation, Fragment, RecyclerView, data class e entidade. Abra a aba Tarefas para ver a lista e consulte o Logcat para acompanhar o ciclo de vida.</string>
+    <string name="tasks_title">Lista com RecyclerView</string>
+</resources>
+
+<!--lifecycle-->

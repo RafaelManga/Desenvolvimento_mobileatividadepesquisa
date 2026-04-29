@@ -1,0 +1,31 @@
+# Android/Gradle
+.gradle/
+local.properties
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Keystore / assinaturas
+*.jks
+*.keystore
+*.pem
+*.p12
+
+# Arquivos sensíveis comuns
+.env
+.env.*
+google-services.json
+key.properties
+secrets.properties
+
+# Sistema
+.DS_Store
+Thumbs.db
